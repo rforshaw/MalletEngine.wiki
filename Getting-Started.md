@@ -72,7 +72,7 @@ In the src folder create a new directory called _com_, within _com_ create _test
 
 Copy the Main.java from the Mallet Engine > _./src/com/linxonline/mallet/main/Main.java_ and place it at the end of the file structure we just created.
 
-Open the Main.java in the TestProject and rename the top line: `package com.linxonline.mallet.main ;`
+Open the _Main.java_ in the TestProject and rename the top line: `package com.linxonline.mallet.main ;`
  to `package com.test.main.Main ;`
 
 ### Running the new Project
