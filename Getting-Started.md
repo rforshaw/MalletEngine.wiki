@@ -68,8 +68,14 @@ Once completed you'll need to open the _Build.xml_ in your favourite text editor
 `<property name="MALLETENGINE"	value="MalletEngine"/>` to `<property name="MALLETENGINE"	value="TestProject"/>`
 
 ### Creating an Entry Point
+In the src folder create a new directory called _com_, within _com_ create _test_ folder, and finally within _test_ create a _main_ folder.
+
+Copy the Main.java from the Mallet Engine > _./src/com/linxonline/mallet/main/Main.java_ and place it at the end of the file structure we just created.
+
+Open the Main.java in the TestProject and rename the top line: `package com.linxonline.mallet.main ;`
+ to `package com.test.main.Main ;`
 
 ### Running the new Project
 On Linux and Mac you will want to open the _run_ file located in ./build/jar folder, and edit the last line, replace com.linxonline.mallet.main.Main with the package location of the new entry point: com.test.main.Main
 
-For Windows you will want to open the _run_ file located in ./build/jar folder, and edit the last line, replace com.linxonline.mallet.main.Main with the package location of the new entry point: com.test.main.Main
+For Windows you will want to open the _run_ file located in _./build/jar_ folder, and edit the last line, replace _com.linxonline.mallet.main.Main_ with the package location of the new entry point: _com.test.main.Main_
