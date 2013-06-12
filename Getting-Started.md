@@ -33,3 +33,5 @@ This jar contains the JogAmp libraries used by Mallet Engine for OpenAL & OpenGL
 On Linux and Mac machines call `./run` from the command line. A `run.bat` has been provided for Windows. Upon running you should be greeted with a black window, with a Moomba in the middle.
 
 ![Running the Mallet Engine example.](http://s1.postimg.org/qhkw131zz/snap1.png)
+
+## Creating your own Project
