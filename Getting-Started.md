@@ -60,3 +60,9 @@ Copy the _MalletEngine.jar_ from Mallet Engine to the _lib_ folder.
 Copy the _run_, _run.bat_, _MalletEngine.jar_, & _base_ from Mallet Engine to the _./build/jar_ folder.
 Copy the _jar_ folder in _lib_ from Mallet Engine to _./build/jar_
 
+Once completed you'll need to open the _Build.xml_ in your favourite text editor.
+
+`<project name="Mallet-Engine" basedir="." default="clean-build">` to `<project name="Test-Project" basedir="." default="clean-build">`
+
+`<property name="MALLETENGINE"	value="MalletEngine"/>` to `<property name="MALLETENGINE"	value="TestProject"/>`
+
