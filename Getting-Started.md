@@ -80,4 +80,4 @@ On Linux and Mac you will want to open the _run_ file located in ./build/jar fol
 
 For Windows you will want to open the _run_ file located in _./build/jar_ folder, and edit the last line, replace _com.linxonline.mallet.main.Main_ with the package location of the new entry point: _com.test.main.Main_
 
-Once the project has been compiled a new jar will appear in the _./build/jar/_ directory. As you did when compiling the Mallet Engine to run the Test Project simple execute the needed _run_ or _run.bat_ for your platform.
+Once the project has been compiled a new jar will appear in the _./build/jar/_ directory. As you did when compiling the Mallet Engine to run the Test Project simply execute the needed _run_ or _run.bat_ for your platform.
