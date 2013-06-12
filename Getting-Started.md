@@ -72,10 +72,12 @@ In the src folder create a new directory called _com_, within _com_ create _test
 
 Copy the Main.java from the Mallet Engine > _./src/com/linxonline/mallet/main/Main.java_ and place it at the end of the file structure we just created.
 
-Open the _Main.java_ in the TestProject and rename the top line: `package com.linxonline.mallet.main ;`
+Open _Main.java_ in TestProject and rename the top line: `package com.linxonline.mallet.main ;`
  to `package com.test.main.Main ;`
 
 ### Running the new Project
 On Linux and Mac you will want to open the _run_ file located in ./build/jar folder, and edit the last line, replace com.linxonline.mallet.main.Main with the package location of the new entry point: com.test.main.Main
 
 For Windows you will want to open the _run_ file located in _./build/jar_ folder, and edit the last line, replace _com.linxonline.mallet.main.Main_ with the package location of the new entry point: _com.test.main.Main_
+
+Once the project has been compiled a new jar will appear in the _./build/jar/_ directory. As you did when compiling the Mallet Engine to run the Test Project simple execute the needed _run_ or _run.bat_ for your platform.
