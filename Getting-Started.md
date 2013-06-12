@@ -51,11 +51,12 @@ Creating your own project is a relatively simple process, however it can be quit
 >>> >>> >>> ./TestProject/build/jar/run
 >>> >>> >>> ./TestProject/build/jar/run.bat
 
+
 Create a new folder called _TestProject_.
 Within _TestProject_ create _src_, _lib_, and _build_ directories.
 Within _build_ create a _jar_ directory.
 Copy the _compile.sh_, and _Build.xml_ from Mallet Engine to the _TestProject_ folder.
 Copy the _MalletEngine.jar_ from Mallet Engine to the _lib_ folder.
 Copy the _run_, _run.bat_, _MalletEngine.jar_, & _base_ from Mallet Engine to the _./build/jar_ folder.
-
+Copy the _jar_ folder in _lib_ from Mallet Engine to _./build/jar_
 
