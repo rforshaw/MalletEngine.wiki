@@ -65,4 +65,3 @@ Once completed you'll need to open the _Build.xml_ in your favourite text editor
 `<project name="Mallet-Engine" basedir="." default="clean-build">` to `<project name="Test-Project" basedir="." default="clean-build">`
 
 `<property name="MALLETENGINE"	value="MalletEngine"/>` to `<property name="MALLETENGINE"	value="TestProject"/>`
-
