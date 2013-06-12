@@ -1,3 +1,6 @@
+## Introduction
+The Mallet Engine provides an effective framework to allow developers to build their game with relative ease. Allowing them to focus on the game creation rather than managing resources and controlling events.
+
 ## Requirements
 Ant - [Download Page](http://ant.apache.org/bindownload.cgi)
 Java JDK - [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
