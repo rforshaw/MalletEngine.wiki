@@ -35,3 +35,9 @@ On Linux and Mac machines call `./run` from the command line. A `run.bat` has be
 ![Running the Mallet Engine example.](http://s1.postimg.org/qhkw131zz/snap1.png)
 
 ## Creating your own Project
+Creating your own project is a relatively simple process, however it can be quite tedious and error prone. Hopefully with later versions, we will automate the process with a script.
+
+./TestProject/
+./TestProject/src/
+./TestProject/lib/
+./TestProject/build/
