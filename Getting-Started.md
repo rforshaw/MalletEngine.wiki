@@ -38,6 +38,24 @@ On Linux and Mac machines call `./run` from the command line. A `run.bat` has be
 Creating your own project is a relatively simple process, however it can be quite tedious and error prone. Hopefully with later versions, we will automate the process with a script.
 
 ./TestProject/
-./TestProject/src/
-./TestProject/lib/
-./TestProject/build/
+>>> ./TestProject/compile.sh
+>>> ./TestProject/Build.xml
+>>> ./TestProject/src/
+>>> ./TestProject/lib/
+>>> >>> ./TestProject/lib/MalletEngine.jar
+>>> ./TestProject/build/
+>>> >>> ./TestProject/build/jar
+>>> >>> >>> ./TestProject/build/jar/base
+>>> >>> >>> ./TestProject/build/jar/jar
+>>> >>> >>> ./TestProject/build/jar/MalletEngine.jar
+>>> >>> >>> ./TestProject/build/jar/run
+>>> >>> >>> ./TestProject/build/jar/run.bat
+
+Create a new folder called _TestProject_.
+Within _TestProject_ create _src_, _lib_, and _build_ directories.
+Within _build_ create a _jar_ directory.
+Copy the _compile.sh_, and _Build.xml_ from Mallet Engine to the _TestProject_ folder.
+Copy the _MalletEngine.jar_ from Mallet Engine to the _lib_ folder.
+Copy the _run_, _run.bat_, _MalletEngine.jar_, & _base_ from Mallet Engine to the _./build/jar_ folder.
+
+
