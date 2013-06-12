@@ -37,6 +37,7 @@ On Linux and Mac machines call `./run` from the command line. A `run.bat` has be
 ## Creating your own Project
 Creating your own project is a relatively simple process, however it can be quite tedious and error prone. Hopefully with later versions, we will automate the process with a script.
 
+### Setting up the folders
 ./TestProject/
 >>> ./TestProject/compile.sh
 >>> ./TestProject/Build.xml
@@ -65,3 +66,10 @@ Once completed you'll need to open the _Build.xml_ in your favourite text editor
 `<project name="Mallet-Engine" basedir="." default="clean-build">` to `<project name="Test-Project" basedir="." default="clean-build">`
 
 `<property name="MALLETENGINE"	value="MalletEngine"/>` to `<property name="MALLETENGINE"	value="TestProject"/>`
+
+### Creating an Entry Point
+
+### Running the new Project
+On Linux and Mac you will want to open the _run_ file located in ./build/jar folder, and edit the last line, replace com.linxonline.mallet.main.Main with the package location of the new entry point: com.test.main.Main
+
+For Windows you will want to open the _run_ file located in ./build/jar folder, and edit the last line, replace com.linxonline.mallet.main.Main with the package location of the new entry point: com.test.main.Main
