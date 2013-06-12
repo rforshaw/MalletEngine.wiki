@@ -1,4 +1,3 @@
-
 ## Requirements
 Ant - [Download Page](http://ant.apache.org/bindownload.cgi)
 Java JDK - [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
@@ -26,3 +25,6 @@ Before we can run the Mallet Engine example, you will need to copy the _jar_ dir
 
 This jar contains the JogAmp libraries used by Mallet Engine for OpenAL & OpenGL support.
 
+On Linux and Mac machines call `./run` from the command line. A `run.bat` has been provided for Windows. Upon running you should be greeted with a black window, with a Moomba in the middle.
+
+![Running the Mallet Engine example.](http://s1.postimg.org/qhkw131zz/snap1.png)
