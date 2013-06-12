@@ -1,5 +1,4 @@
 
-
 ## Requirements
 Ant - [Download Page](http://ant.apache.org/bindownload.cgi)
 Java JDK - [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
@@ -14,9 +13,16 @@ To compile the Mallet Engine, open your preferred terminal program and change di
 
 `./compile.sh`
 
-For windows users, you'll need to do this manually at the moment, using the commands:
+For windows users, you'll need to do this manually, using:
 
-`ant clean
-ant -f Build.xml`
+`ant clean`
 
+`ant -f Build.xml`
+
+The compiled version of the Mallet Engine will be situated in the _./build/jar_ folder.
+
+## Running
+Before we can run the Mallet Engine example, you will need to copy the _jar_ directory in _./lib_ to _./build/jar/_ resulting in the final directory structure _./build/jar/jar_.
+
+This jar contains the JogAmp libraries used by Mallet Engine for OpenAL & OpenGL support.
 
