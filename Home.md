@@ -1,1 +1,1 @@
-Welcome to the MalletEngine wiki!
+Hello and welcome to the Mallet Engine wiki page. This wiki aims to document & detail the technical decisions made in implementing the different systems that make up the Mallet Engine.
