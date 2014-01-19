@@ -16,13 +16,13 @@ Like many Java based applications Mallet Engine uses the Ant Build System. This 
 
 To compile the Mallet Engine, open your preferred terminal program and change directory till it reaches the Mallet Engine folder. On Linux & Mac, you can simple call the _compile.sh_ script. This script will clean the previous build and begin recompiling.
 
-<./compile.sh>
+    ./compile.sh
 
 For windows users, you'll need to do this manually, using:
 
-<ant clean>
+    ant clean
 
-<ant -f Build.xml>
+    ant -f Build.xml
 
 The compiled version of the Mallet Engine will be situated in the _./build/jar_ folder.
 
