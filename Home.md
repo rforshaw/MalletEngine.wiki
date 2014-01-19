@@ -14,8 +14,8 @@ If you wish to learn more about the underlying systems that make up the Mallet E
 
 ### Links
 
-[Getting Started](https://github.com/rforshaw/MalletEngine/wiki/Getting-Started)
-[Mallet Engine Overview](https://github.com/rforshaw/MalletEngine/wiki/Mallet-Engine-Overview)
+* [Getting Started](https://github.com/rforshaw/MalletEngine/wiki/Getting-Started)
+* [Mallet Engine Overview](https://github.com/rforshaw/MalletEngine/wiki/Mallet-Engine-Overview)
 
 ### Notes
 
