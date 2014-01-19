@@ -1,27 +1,28 @@
 # Introduction
 The Mallet Engine is designed to be a flexible framework, providing an abstract layer from the underlying technologies used. Allowing the Mallet Engine to take advantage of a wide range of different libraries and platform features, while still providing a consistent interface for developers to design and build their games to.
 
-This tutorial aims to show you how to compile the Mallet Engine and introduce you to creating your own game project.
+This tutorial aims to provide a concise way to compile the Mallet Engine and start your own project from scratch. I aim to streamline this process by providing a pre-compiled Mallet Engine, and a blank project to start developing your game as soon as possible.  
 
 ## Requirements
 Ant - [Download Page](http://ant.apache.org/bindownload.cgi)
-Java JDK - [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+Java JDK 6+ - [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 OpenAL - [Windows Download Page](http://connect.creativelabs.com/openal/Downloads/oalinst.zip)
 
 If you are a Linux user these should be available in your distributions package manager. Windows users will need to install the packages manually.
 
 ## Compiling
-By default the program uses the Ant build system for compiling Mallet Engine. This tutorial will discuss how to compile Mallet Engine using a Command Line Interface. However, you can easily use your preferred IDE to do the job.
+
+Like many Java based applications Mallet Engine uses the Ant Build System. This tutorial will discuss how to compile the Mallet Engine via the command line, there is currently no project files available for popular IDEs, you'll have to set that up yourself.
 
 To compile the Mallet Engine, open your preferred terminal program and change directory till it reaches the Mallet Engine folder. On Linux & Mac, you can simple call the _compile.sh_ script. This script will clean the previous build and begin recompiling.
 
-`./compile.sh`
+<./compile.sh>
 
 For windows users, you'll need to do this manually, using:
 
-`ant clean`
+<ant clean>
 
-`ant -f Build.xml`
+<ant -f Build.xml>
 
 The compiled version of the Mallet Engine will be situated in the _./build/jar_ folder.
 
