@@ -38,7 +38,7 @@ To run the example-game for Linux and Mac call:
 
 For Windows users :    
 
-   run.bat
+    run.bat
 
 Upon running you should be greeted with a Moomba. To see additional example code, check out _src/com/linxonline/mallet/main/Main.java_
 
