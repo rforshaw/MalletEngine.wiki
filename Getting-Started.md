@@ -3,14 +3,14 @@ The Mallet Engine is designed to be a flexible framework, providing an abstract 
 
 This tutorial aims to provide a concise way to compile the Mallet Engine and start your own project from scratch. I aim to streamline this process by providing a pre-compiled Mallet Engine, and a blank project to start developing your game as soon as possible.  
 
-## Requirements
+### Requirements
 Ant - [Download Page](http://ant.apache.org/bindownload.cgi)
 Java JDK 6+ - [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 OpenAL - [Windows Download Page](http://connect.creativelabs.com/openal/Downloads/oalinst.zip)
 
 If you are a Linux user these should be available in your distributions package manager. Windows users will need to install the packages manually.
 
-## Compiling
+### Compiling
 
 Like many Java based applications Mallet Engine uses the Ant Build System. This tutorial will discuss how to compile the Mallet Engine via the command line, there is currently no project files available for popular IDEs, you'll have to set that up yourself.
 
@@ -26,7 +26,7 @@ For windows users, you'll need to do this manually, using:
 
 The compiled version of the Mallet Engine will be situated in the _./build/jar_ folder.
 
-## Running
+### Running
 Before we can run the Mallet Engine example, you will need to copy the _jar_ directory in _./lib_ to _./build/jar/_ resulting in the final directory structure _./build/jar/jar_.
 
 This jar contains the JogAmp libraries used by Mallet Engine for OpenAL & OpenGL support.
