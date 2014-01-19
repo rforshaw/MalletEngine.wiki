@@ -4,9 +4,9 @@ The Mallet Engine is designed to be a flexible framework, providing an abstract 
 This tutorial aims to provide a concise way to compile the Mallet Engine and start your own project from scratch. I aim to streamline this process by providing a pre-compiled Mallet Engine, and a blank project to start developing your game as soon as possible.  
 
 ### Requirements
-Ant - [Download Page](http://ant.apache.org/bindownload.cgi)
-Java JDK 6+ - [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-OpenAL - [Windows Download Page](http://connect.creativelabs.com/openal/Downloads/oalinst.zip)
+* Ant - [Download Page](http://ant.apache.org/bindownload.cgi)
+* Java JDK 6+ - [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* OpenAL - [Windows Download Page](http://connect.creativelabs.com/openal/Downloads/oalinst.zip)
 
 If you are a Linux user these should be available in your distributions package manager. Windows users will need to install the packages manually.
 
