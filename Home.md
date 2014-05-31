@@ -6,9 +6,9 @@ If you wish to get started quickly I recommend reading the [Getting Started](htt
 
 ## About
 
-The Mallet Engine was written for fun to provide a flexible framework of tools to build games on top of without having to worry about the underlying technologies. It provides an abstract layer for developer to write their game once and have it run anywhere without having to rewrite their entire game. Because of this modular nature, the engine can be used to write games for Linux, Windows, Mac, Android and even iOS!
+The Mallet Engine was written for fun to provide a flexible framework of tools to build games on top of without having to worry about the underlying technologies. It provides an abstract layer for developers to write their game once and have it run anywhere without having to rewrite their entire game. Because of this modular nature, the engine can be used to write games for Linux, Windows, Mac, Android and even iOS!
 
-As it stands the Mallet Engine project currently only provides the API for Linux, Windows, & Mac. The Android and iOS support will be added later when I get the time to update some of their backend systems to the latest Mallet Engine implementations.
+As it stands the Mallet Engine project currently only provides the API for Linux, Windows, Mac, & Android. iOS support will be added later when I get the time to update some of their backend systems to the latest Mallet Engine implementations.
 
 If you wish to learn more about the underlying systems that make up the Mallet Engine I recommend taking a look at the [Mallet Engine Overview](https://github.com/rforshaw/MalletEngine/wiki/Mallet-Engine-Overview).
 
