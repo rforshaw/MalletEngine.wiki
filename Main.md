@@ -1,11 +1,78 @@
-# Main
+# Overview
 
-When developing a game across multiple operating-systems you will want to separate the aspect that loads the game-logic and engine level dependencies. This ensures the initialisation of the engine sub-systems do not interfere or accidentally mix with game-state creation.
+The Mallet Engine was designed to make the initialisation of the game-engine sub-systems a relatively painless experience for developers who are interested in developing their game with the default sub-systems, however, it was also designed to allow advanced developers who are unsatisfied with the defaults to use a custom implementation without getting in the way of game-logic.
 
-The starter interface 
+Another important aspect was to ensure that game-engine initialisation did not mingle with game-logic initialisation. The Starter Interface along with Game Loader was devised to allow a developer to keep game-logic initialisation constant irrespective of platform and the sub-systems being used.
 
-# Starter Interface
+`
+package com.linxonline.mallet.main.desktop ;
 
-# Desktop Starter
+public final class DesktopTestMain
+{
+	public static void main( String _args[] )
+	{
+		final DesktopTestStarter starter = new DesktopTestStarter() ;
+		starter.init() ;
+	}
+}
+`
 
-## Desktop Test Starter
+`
+package com.linxonline.mallet.main.desktop ;
+
+public class DesktopTestStarter extends DesktopStarter
+{
+	/**
+		Specify the backend systems to be used.
+		Use OpenGL & OpenAL - GLDefaultSystem.
+		Use the DesktopFileSystem for the file system.
+	*/
+	public DesktopTestStarter()
+	{
+		super( new GLDefaultSystem(), new DesktopFileSystem() ) ;
+	}
+
+	@Override
+	protected GameLoader getGameLoader()
+	{
+		return new GameTestLoader() ;
+	}
+}
+`
+
+`
+package com.linxonline.mallet.game.test ;
+
+/**
+	Example on how to implement the Game Loader class.
+	Initialise your Game States and add them to the 
+	Game System passed in. Remember to tell the Game System
+	what is the default-state!
+*/
+public final class GameTestLoader extends GameLoader
+{
+	public GameTestLoader() {}
+
+	@Override
+	public void loadGame( final GameSystem _system )
+	{
+		_system.addGameState( new GameState( "DEFAULT" )
+		{
+			public void initGame()			// Called when state is started
+			{
+				renderTextureExample() ;
+			}
+
+			/**
+				Add a texture and render directly to the renderer
+			**/
+			public void renderTextureExample()
+			{
+                            ...
+			}
+		} ) ;
+
+		_system.setDefaultGameState( "DEFAULT" ) ;		// Define what Game State should be run first
+	}
+}
+`
