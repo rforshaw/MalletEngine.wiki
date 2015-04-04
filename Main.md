@@ -15,62 +15,59 @@ Another important aspect was to ensure that game-engine initialisation did not m
     	}
     }
 
-`
-package com.linxonline.mallet.main.desktop ;
+    package com.linxonline.mallet.main.desktop ;
 
-public class DesktopTestStarter extends DesktopStarter
-{
-	/**
-		Specify the backend systems to be used.
-		Use OpenGL & OpenAL - GLDefaultSystem.
-		Use the DesktopFileSystem for the file system.
-	*/
-	public DesktopTestStarter()
-	{
-		super( new GLDefaultSystem(), new DesktopFileSystem() ) ;
-	}
+    public class DesktopTestStarter extends DesktopStarter
+    {
+    	/**
+    		Specify the backend systems to be used.
+    		Use OpenGL & OpenAL - GLDefaultSystem.
+    		Use the DesktopFileSystem for the file system.
+    	*/
+    	public DesktopTestStarter()
+    	{
+    		super( new GLDefaultSystem(), new DesktopFileSystem() ) ;
+    	}
 
-	@Override
-	protected GameLoader getGameLoader()
-	{
-		return new GameTestLoader() ;
-	}
-}
-`
+    	@Override
+    	protected GameLoader getGameLoader()
+    	{
+    		return new GameTestLoader() ;
+    	}
+    }
 
 `
-package com.linxonline.mallet.game.test ;
+    package com.linxonline.mallet.game.test ;
 
-/**
-	Example on how to implement the Game Loader class.
-	Initialise your Game States and add them to the 
-	Game System passed in. Remember to tell the Game System
-	what is the default-state!
-*/
-public final class GameTestLoader extends GameLoader
-{
-	public GameTestLoader() {}
+    /**
+    	Example on how to implement the Game Loader class.
+    	Initialise your Game States and add them to the 
+    	Game System passed in. Remember to tell the Game System
+    	what is the default-state!
+    */
+    public final class GameTestLoader extends GameLoader
+    {
+    	public GameTestLoader() {}
 
-	@Override
-	public void loadGame( final GameSystem _system )
-	{
-		_system.addGameState( new GameState( "DEFAULT" )
-		{
-			public void initGame()			// Called when state is started
-			{
-				renderTextureExample() ;
-			}
+    	@Override
+    	public void loadGame( final GameSystem _system )
+    	{
+    		_system.addGameState( new GameState( "DEFAULT" )
+    		{
+    			public void initGame()			// Called when state is started
+    			{
+    				renderTextureExample() ;
+    			}
 
-			/**
-				Add a texture and render directly to the renderer
-			**/
-			public void renderTextureExample()
-			{
-                            ...
-			}
-		} ) ;
+    			/**
+    				Add a texture and render directly to the renderer
+    			**/
+    			public void renderTextureExample()
+    			{
+                                ...
+    			}
+    		} ) ;
 
-		_system.setDefaultGameState( "DEFAULT" ) ;		// Define what Game State should be run first
-	}
-}
-`
+    		_system.setDefaultGameState( "DEFAULT" ) ;		// Define what Game State should be run first
+    	}
+    }
