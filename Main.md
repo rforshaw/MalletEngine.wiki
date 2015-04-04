@@ -6,6 +6,8 @@ Another important aspect was to ensure that game-engine initialisation did not m
 
 # Main
 
+The Mallet Engine requires very little from main as a desktop application, it requires a Desktop Starter implementation to be constructed and then subsequently initialised. Calling init() should kick-off the engines game-loop and begin running the developers game-logic.
+
     package com.linxonline.mallet.main.desktop ;
 
     public final class DesktopTestMain
@@ -18,6 +20,8 @@ Another important aspect was to ensure that game-engine initialisation did not m
     }
 
 # Desktop Starter
+
+For most developers developing a desktop application using the Mallet Engine will require Desktop Starter to be implemented, Desktop Starter allows the developer to choose which sub-systems and what file-system they wish to use, for most developers this will be GLDefaultSystem, and DesktopFileSystem.
 
     package com.linxonline.mallet.main.desktop ;
 
