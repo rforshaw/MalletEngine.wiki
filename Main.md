@@ -4,18 +4,16 @@ The Mallet Engine was designed to make the initialisation of the game-engine sub
 
 Another important aspect was to ensure that game-engine initialisation did not mingle with game-logic initialisation. The Starter Interface along with Game Loader was devised to allow a developer to keep game-logic initialisation constant irrespective of platform and the sub-systems being used.
 
-`
-package com.linxonline.mallet.main.desktop ;
+`package com.linxonline.mallet.main.desktop ;`
 
-public final class DesktopTestMain
-{
-	public static void main( String _args[] )
-	{
-		final DesktopTestStarter starter = new DesktopTestStarter() ;
-		starter.init() ;
-	}
-}
-`
+`public final class DesktopTestMain`
+`{`
+	`public static void main( String _args[] )`
+	`{`
+		`final DesktopTestStarter starter = new DesktopTestStarter() ;`
+		`starter.init() ;`
+	`}`
+`}`
 
 `
 package com.linxonline.mallet.main.desktop ;
