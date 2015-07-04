@@ -5,7 +5,7 @@ This tutorial aims to provide a concise way to compile the Mallet Engine and sta
 
 ### Compiling the Mallet Engine
 
-[Compiling Mallet Engine for Desktop]
+[[Compiling Mallet Engine for Desktop]]
 
 [Compiling Mallet Engine for Android]
 
