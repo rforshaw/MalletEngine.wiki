@@ -7,9 +7,9 @@ This tutorial aims to provide a concise way to compile the Mallet Engine and sta
 
 [[Compiling Mallet Engine for Desktop]]
 
-[Compiling Mallet Engine for Android]
+[[Compiling Mallet Engine for Android]]
 
-[Compiling Mallet Engine for iOS]
+[[Compiling Mallet Engine for iOS]]
 
 ### Creating a Game Project
 
