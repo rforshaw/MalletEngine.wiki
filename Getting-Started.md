@@ -1,5 +1,5 @@
 # Introduction
-The Mallet Engine is designed to be a flexible framework, providing an abstract layer from the underlying technologies used. Allowing the Mallet Engine to take advantage of a wide range of different libraries and platform features, while still providing a consistent interface for developers to design and build their games to.
+The Mallet Engine is designed to be a flexible framework, providing an abstract layer from the underlying technologies used. This allows the Mallet Engine to take advantage of a wide range of different libraries and platform features, while still providing a consistent interface for developers to design and build their games to.
 
 This tutorial aims to provide a concise way to compile the Mallet Engine and start your own project from scratch. I aim to streamline this process by providing a pre-compiled Mallet Engine, and a blank project to start developing your game as soon as possible.  
 
