@@ -7,7 +7,7 @@ If you are using _git_ you can pull the Mallet Engine repository with:
 or [click here](https://github.com/rforshaw/MalletEngine/archive/master.zip) to download the zipped version.
 
 ## Requirements
-* Ant - [Download Page](http://ant.apache.org/bindownload.cgi) - The engine uses the Ant build system for both Android and Desktop.
+* Ant - [Download Page](http://ant.apache.org/bindownload.cgi)
 * Java JDK 6+ - [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * OpenAL - [Windows Download Page](http://connect.creativelabs.com/openal/Downloads/oalinst.zip)
 
