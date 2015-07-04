@@ -10,6 +10,7 @@ or [click here](https://github.com/rforshaw/MalletEngine/archive/master.zip) to 
 * Ant - [Download Page](http://ant.apache.org/bindownload.cgi)
 * Java JDK 6+ - [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * OpenAL - [Windows Download Page](http://connect.creativelabs.com/openal/Downloads/oalinst.zip)
+* JOGL - [Download Page](http://jogamp.org/deployment/jogamp-current/archive/jogamp-all-platforms.7z)
 
 If you are a Linux user these should be available in your distributions package manager. Windows users will need to install the packages manually.
 
@@ -18,6 +19,7 @@ If you are a Linux user these should be available in your distributions package 
 Like many Java based applications Mallet Engine uses the Ant Build System. This tutorial will discuss how to compile the Mallet Engine via the command line, there is currently no project files available for popular IDEs, you'll have to set that up yourself.
 
 
+To compile the Mallet Engine navigate to the desktop directory within the Mallet Engine folder. 
 
 To compile the Mallet Engine, open your preferred terminal program and change directory till it reaches the Mallet Engine folder. On Linux & Mac, you can simple call the _compile.sh_ script. This script will clean the previous build and begin recompiling.
 
