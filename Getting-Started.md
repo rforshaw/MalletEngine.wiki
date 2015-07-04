@@ -3,6 +3,16 @@ The Mallet Engine is designed to be a flexible framework, providing an abstract 
 
 This tutorial aims to provide a concise way to compile the Mallet Engine and start your own project from scratch. I aim to streamline this process by providing a pre-compiled Mallet Engine, and a blank project to start developing your game as soon as possible.  
 
+### Compiling the Mallet Engine
+
+[Compiling Mallet Engine for Desktop]
+[Compiling Mallet Engine for Android]
+[Compiling Mallet Engine for iOS]
+
+### Creating a Game Project
+
+
+
 ### Requirements
 * Ant - [Download Page](http://ant.apache.org/bindownload.cgi)
 * Java JDK 6+ - [Download Page](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
