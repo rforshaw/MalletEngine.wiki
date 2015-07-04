@@ -10,9 +10,11 @@ This tutorial aims to provide a concise way to compile the Mallet Engine and sta
 
 If you are a Linux user these should be available in your distributions package manager. Windows users will need to install the packages manually.
 
-### Compiling
+### Compiling Mallet Engine
 
 Like many Java based applications Mallet Engine uses the Ant Build System. This tutorial will discuss how to compile the Mallet Engine via the command line, there is currently no project files available for popular IDEs, you'll have to set that up yourself.
+
+
 
 To compile the Mallet Engine, open your preferred terminal program and change directory till it reaches the Mallet Engine folder. On Linux & Mac, you can simple call the _compile.sh_ script. This script will clean the previous build and begin recompiling.
 
