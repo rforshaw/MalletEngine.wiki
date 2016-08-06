@@ -1,1 +1,1 @@
-Discuss the Event System Implementation
+The Event System is designed to allow disparate systems/entities to communicate with each other without knowing anything about the receiver or sender.
