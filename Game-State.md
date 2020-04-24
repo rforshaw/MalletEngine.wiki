@@ -1,1 +1,0 @@
-Discuss the Game State and State Machine.
