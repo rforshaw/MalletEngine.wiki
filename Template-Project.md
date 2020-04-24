@@ -65,4 +65,4 @@ _initGame()_ is where you initialise your entities for a game.
         }
     } ) ;
 
-_GameSettings_ is used to define the absolute bare minimum required to initialise the system. It defines the applications name, where the engine should look for the configuration file ('base/config.cfg') and the default windows and render viewport dimensions. You can pass all of these parameters into the constructor, but you'll most likely only change the application name. 
+_GameSettings_ is used to define the absolute bare minimum required to initialise the system. It defines the applications name, where the engine should look for the configuration file ('base/config.cfg') and the default window and render viewport dimensions. You can pass all of these parameters into the constructor, but you'll most likely only change the application name. 
