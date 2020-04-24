@@ -1,16 +1,20 @@
 # Welcome!
 
-Hello, and welcome to the Mallet Engine wiki, this wiki aims to detail the vast array of systems that make up the engine and how you as a developer can take advantage of it for your own projects. 
+This wiki will be broken up into two components, the first component will cover the structure of the Mallet Engine and how all the systems come together. Its goal is to provide insight to developers who wish to replace sub-systems, or improve on the existing code base. 
 
-If you wish to get started quickly I recommend reading the [Getting Started](https://github.com/rforshaw/MalletEngine/wiki/Getting-Started) page. It will introduce getting the Mallet Engine sources and how to set up your own project.
+The second component is geared specifically towards game-developers who wish to use the engine to build a game. It will provide an overall view on how you can use the Mallet Engine as an effective framework to build your game.
+
+This wiki is not intended as a tutorial hub, it will not focus on taking you step by step on how to build a game. It will cover what is currently available and how each system is expected to be used.
 
 ## About
 
-The Mallet Engine was written for fun to provide a flexible framework of tools to build games on top of without having to worry about the underlying technologies. It provides an abstract layer for developers to write their game once and have it run anywhere without having to rewrite their entire game. Because of this modular nature, the engine can be used to write games for Linux, Windows, Mac, Android and even iOS!
+The Mallet Engine was written for fun, an excuse to understand and to get to grips with the core concepts of what makes a game-engine, overtime game-engine development has evolved and I wanted to try my hand at the task.
 
-As it stands the Mallet Engine project currently only provides the API for Linux, Windows, Mac, & Android. iOS support will be added later when I get the time to update some of their backend systems to the latest Mallet Engine implementations.
+When the Mallet Engine was originally conceived entity-component systems were starting to come into the forefront, and designing multi-threaded systems was a dark-art which resulted in all kind of horrors. Now, these patterns and concepts are understood to a greater deal and you'll see the Mallet Engine has changed to reflect this learning.
 
-If you wish to learn more about the underlying systems that make up the Mallet Engine I recommend taking a look at the [Mallet Engine Overview](https://github.com/rforshaw/MalletEngine/wiki/Mallet-Engine-Overview).
+Though I aim to keep some form of consistency from one version to another, I do not hold it as paramount. If you choose to use the engine - do not expect a new commit to be backwards compatible, be careful!
+
+At the moment the Mallet Engine has been built for Linux, Windows, Mac, and Android. It has transpile support for iOS and the Web, however, these platforms have not seen much activity is recent years.
 
 ### Links
 
@@ -19,6 +23,4 @@ If you wish to learn more about the underlying systems that make up the Mallet E
 
 ### Notes
 
-At the moment a pre-compiled version of the Mallet Engine is not available, this will hopefully be rectified soon, as I aim to provide the engine with a blank project to allow developers to get started on their own projects quickly.
-
-The Mallet Engine project is broken down into two libraries: The engine, and the editor. Currently the editor is in development and is not fully featured, be aware the editor may be unstable and not work as expected.
+Once you've compiled the engine copy: ./TemplateProject, this can be used as a starting point for making a game.
