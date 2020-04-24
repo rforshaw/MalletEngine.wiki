@@ -1,1 +1,0 @@
-The Event System is designed to allow disparate systems/entities to communicate without knowing anything about the sender or receiver. 
