@@ -18,7 +18,7 @@ At the moment the Mallet Engine has been built for Linux, Windows, Mac, and Andr
 
 ### Links
 
-* [Getting Started](https://github.com/rforshaw/MalletEngine/wiki/Getting-Started)
+* [Template Project](https://github.com/rforshaw/MalletEngine/wiki/Template-Project)
 * [Mallet Engine Overview](https://github.com/rforshaw/MalletEngine/wiki/Mallet-Engine-Overview)
 
 ### Notes
