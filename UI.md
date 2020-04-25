@@ -20,4 +20,4 @@ The UI framework provides a variety of ways to construct UIElements, the most im
     final UIElement.Meta meta = new UIElement.Meta() ;
     final UIElement element = UIGenerator.<UIElement>create( meta ) ;
     
-Meta objects are designed to be written out to file - the Mallet Engine currently supports _.jui_ - which can be read in and the meta objects recreated. Meta objects are a great intermediary. 
+Meta objects are designed to be written out to file - the Mallet Engine currently supports _.jui_ - which can be read in and the meta objects recreated. Meta objects are a great intermediary layer. 
