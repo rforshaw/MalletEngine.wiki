@@ -1,0 +1,23 @@
+# UI
+
+The Mallet Engine provides a UI framework loosely based on Qt, it has a focus on dynamic layout, allowing the game-developers to concentrate on the visual aspect.
+
+The core of the UI framework is the _UIElement_ which provides access to user-input, and a draw delegate. The _UIElement_ does not do any rendering, you are expected to add _GUIComponents_.
+
+Similar to Qt _signal and slots_ play a heavy role, if you look at _UIElement_ any action that results in a change of state provides a _signal_, you can connect a _slot_ to a _signal_, this _slot_ will be called if the element receives the appropriate action.
+
+    final UIElement element = new UIElement() ;
+    UIElement.connect( element, element.positionChanged(), ( final UIElement _element ) ->
+    {
+        final Vector3 position = _element.getPosition() ;
+        System.out.println( "Position changed: " + position ) ;
+    } ) ;
+
+# Meta
+
+The UI framework provides a variety of ways to construct UIElements, the most important form is _Meta_ objects. A _Meta_ object contains all the base state that is required to construct that _UIElement_. Classes that extend _UIElement_ are expected to also extend _UIElement.Meta_.
+
+    final UIElement.Meta meta = new UIElement.Meta() ;
+    final UIElement element = UIGenerator.<UIElement>create( meta ) ;
+    
+Meta objects are designed to be written out to file - the Mallet Engine currently supports _.jui_ - which can be read in and the meta objects recreated. Meta objects are a great intermediary. 
