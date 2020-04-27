@@ -92,12 +92,13 @@ By default a _UIElement_ does not have all the information it needs to receive u
         // ... edge settings go here
     }
 
-    final UILayout layout = UIGenerator.<UILayout>create( new UILayout.Meta() ) ;
+    final UILayout windowLayout = ui.<UILayout>addElement( UIFactory.createWindowLayout( ILayout.Type.VERTICAL ) ) ;
+    final UILayout layout = windowLayout.<UILayout>addElement( UIGenerator.<UILayout>create( new UILayout.Meta() ) ) ;
     final UIButton button = layout.<UIButton>addElement( UIGenerator.<UIButton>create( buttonMeta ) ) ;
+
     UIElement.connect( button, button.released(), ( final UIButton _button ) ->
     {
         System.out.println( "Button Released!" ) ;
     } ) ;
 
-    ui.addElement( layout ) ;
     addEntity( entity ) ;
