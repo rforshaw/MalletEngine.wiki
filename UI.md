@@ -20,4 +20,10 @@ The UI framework provides a variety of ways to construct UIElements, the most im
     final UIElement.Meta meta = new UIElement.Meta() ;
     final UIElement element = UIGenerator.<UIElement>create( meta ) ;
     
-Meta objects are designed to be written out to file - the Mallet Engine currently supports _.jui_ - which can be read in and the meta objects recreated. Meta objects are a great intermediary layer. 
+Meta objects are designed to be written out to file - the Mallet Engine currently supports _.jui_ - which can be read in and the meta objects recreated. Meta objects are a great intermediary layer.
+
+# Components
+
+A _UIElement_ can have custom logic attached to it - similar to _Entity_ - using _UIElement.Component_, the parent is passed to the component and you can attach slots to the signals.
+
+If you wish to add visual elements extend _GUIComponent_ or one of the specialist components such as _GUIDraw_.
