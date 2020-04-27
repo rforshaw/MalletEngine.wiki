@@ -13,6 +13,8 @@ Similar to Qt _signal and slots_ play a heavy role, if you look at _UIElement_ a
         System.out.println( "Position changed: " + position ) ;
     } ) ;
 
+_UIElement_ is typically extended to provide additional logic, for example _UILayout_ or to introduce new signals for a specialist use case (_UIButton_).
+
 # Meta
 
 The UI framework provides a variety of ways to construct UIElements, the most important form is _Meta_ objects. A _Meta_ object contains all the base state that is required to construct that _UIElement_. Classes that extend _UIElement_ are expected to also extend _UIElement.Meta_.
