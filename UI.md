@@ -24,7 +24,9 @@ It supports the concept of child elements, it manages each child's position, the
 A _UILayout_ can be put into different _modes_ which is used to determine how its children are layed out within the space a _UILayout_ is given.
 
     1) VERTICAL, all elements are given an equal proportion of the height, and consume all of the width. Elements that have a minimum requirement are given that area first, then the rest is distributed. If an element is given more than their maximum, then the difference is distributed to the other elements.
-    1) HORIZONTAL, all elements are given an equal proportion of the width, and consume all of the height. Elements that have a minimum requirement are given that area first, then the rest is distributed. If an element is given more than their maximum, then the difference is distributed to the other elements.
+    2) HORIZONTAL, all elements are given an equal proportion of the width, and consume all of the height. Elements that have a minimum requirement are given that area first, then the rest is distributed. If an element is given more than their maximum, then the difference is distributed to the other elements.
+    3) GRID, using the elements minimum or maximum length fill out the area of the layout from left to right.
+    4) FORM, not yet implemented.
 
 Note: A _UILayout_ can be a child of another _UILayout_.
 
