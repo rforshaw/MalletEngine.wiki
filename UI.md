@@ -19,7 +19,7 @@ Setting the dimensions of a UIElement is not done in pixels, due to a pixel bein
 
 By default the Mallet Engine uses metric (centimetres) when setting dimensions. This can be changed to imperial (inches) within the config.
 
-The engine will calculate the monitor resolution to metric ratio, or you can override by calling _UIRatio.setGlobalRatio()_.
+The engine will calculate the dpcm or dpi automatically based on the primary monitor, or you can override by calling _UIRatio.setGlobalRatio()_. If the user shifts to a different sized monitor the engine will not readjust.
 
 ## UILayout
 
