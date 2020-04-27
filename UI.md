@@ -36,7 +36,12 @@ Note: If you want the child elements to go beyond the area provided by the layou
 
 ## UIList
 
-_UIList_ extends _UILayout_ it allows child elements to go beyond the scope of the lists view port. 
+_UIList_ extends _UILayout_ it allows child elements to go beyond the scope of the list's view port. 
+
+    1) VERTICAL, display the elements from top to bottom, can consume all the width, element will be given requested height if set, if element does not have a height greater than 0, then minimum height is used, if minimum is not set, then maximum height is used, if the element does not specify then the lists default item size is used.
+    2) HORIZONTAL, display the elements from left to right, can consume all the height, element will be given requested width if set, if element does not have a width greater than 0, then minimum width is used, if minimum is not set, then maximum width is used, if the element does not specify then the lists default item size is used.
+    3) GRID, *to add*
+    4) FORM, not yet implemented.
 
 # Meta
 
