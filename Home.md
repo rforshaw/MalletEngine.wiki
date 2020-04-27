@@ -1,8 +1,8 @@
 # Welcome!
 
-This wiki will be broken up into two components, the first component will cover the structure of the Mallet Engine and how all the systems come together. Its goal is to provide insight to developers who wish to replace sub-systems, or improve on the existing code base. 
+This wiki will be broken up into two sections, the first section will cover the structure of the Mallet Engine and how all the systems come together. Its goal is to provide insight to developers who wish to replace sub-systems, or improve on the existing code base. 
 
-The second component is geared specifically towards game-developers who wish to use the engine to build a game. It will provide an overall view on how you can use the Mallet Engine as an effective framework to build your game.
+The second section is geared specifically towards game-developers who wish to use the engine to build a game. It will provide an overall view on how you can use the Mallet Engine as an effective framework to build your game.
 
 This wiki is not intended as a tutorial hub, it will not focus on taking you step by step on how to build a game. It will cover what is currently available and how each system is expected to be used.
 
