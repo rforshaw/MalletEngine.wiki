@@ -28,6 +28,9 @@ A _UIElement_ can have custom logic attached to it - similar to _Entity_ - using
 
 If you wish to add visual elements extend _GUIComponent_ or one of the specialist components such as _GUIDraw_.
 
+    final UIButton.Meta meta = new UIButton.Meta() ;
+    final GUIPanelEdge.Meta edge = meta.addComponent( new GUIPanelEdge.Meta() ) ;
+			
 Components also support Meta objects, you can add these meta objects to the element meta and they will be created at the same time as the UI element.
 
 As with _UIElement_, you should also extend _Component.Meta_ when extending _Component_.
