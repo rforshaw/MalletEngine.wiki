@@ -15,6 +15,16 @@ Similar to Qt _signal and slots_ play a heavy role, if you look at _UIElement_ a
 
 _UIElement_ is typically extended to provide additional logic, for example _UILayout_ or to introduce new signals for a specialist use case (_UIButton_).
 
+## UILayout
+
+_UILayout_ extends _UIElement_ and is probably the second most important class to to the UI framework.
+
+It supports the concept of child elements, it manages each child's position, their area, and what input events they receive.
+
+A _UILayout_ can be put into different _modes_ which is used to determine how its children are layed out within the space a _UILayout_ is given.
+
+Note: A _UILayout_ can be a child of another _UILayout_.
+
 # Meta
 
 The UI framework provides a variety of ways to construct UIElements, the most important form is _Meta_ objects. A _Meta_ object contains all the base state that is required to construct that _UIElement_. Classes that extend _UIElement_ are expected to also extend _UIElement.Meta_.
