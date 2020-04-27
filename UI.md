@@ -75,3 +75,7 @@ If you wish to add visual elements extend _GUIComponent_ or one of the specialis
 Components also support Meta objects, you can add these meta objects to the element meta and they will be created at the same time as the UI element.
 
 As with _UIElement_, you should also extend _Component.Meta_ when extending _Component_.
+
+# Entity / UIComponent
+
+By default a _UIElement_ does not have all the information it needs to receive user-input, or display content to the screen, this needs to be provided to it. It is expected that the elements will be added to a _UIComponent_ which is given to an Entity. The _UIComponent_ will acquire the needed resources on behalf of the elements.
