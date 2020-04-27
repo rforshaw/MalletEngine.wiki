@@ -28,7 +28,15 @@ A _UILayout_ can be put into different _modes_ which is used to determine how it
     3) GRID, using the elements minimum or maximum length fill out the area of the layout from left to right.
     4) FORM, not yet implemented.
 
+    final UILayout layout = new UILayout( ILayout.Type.VERTICAL ) ;
+
 Note: A _UILayout_ can be a child of another _UILayout_.
+
+Note: If you want the child elements to go beyond the area provided by the layout, you might want to looks at _UIList_.
+
+## UIList
+
+_UIList_ extends _UILayout_ it allows child elements to go beyond the scope of the lists view port. 
 
 # Meta
 
@@ -36,7 +44,10 @@ The UI framework provides a variety of ways to construct UIElements, the most im
 
     final UIElement.Meta meta = new UIElement.Meta() ;
     final UIElement element = UIGenerator.<UIElement>create( meta ) ;
-    
+
+    final UILayout.Meta meta = new UILayout.Meta() ;
+    final UILayout layout = UIGenerator.<UILayout>create( meta ) ;
+
 Meta objects are designed to be written out to file - the Mallet Engine currently supports _.jui_ - which can be read in and the meta objects recreated. Meta objects are a great intermediary layer.
 
 # Components
