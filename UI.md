@@ -1,4 +1,4 @@
-# UI
+# UI Framework / UIElement
 
 The Mallet Engine provides a UI framework loosely based on Qt, it has a focus on dynamic layout, allowing the game-developers to concentrate on the visual aspect.
 
