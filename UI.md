@@ -28,7 +28,9 @@ A _UILayout_ can be put into different _modes_ which is used to determine how it
     3) GRID, using the elements minimum or maximum length fill out the area of the layout from left to right.
     4) FORM, not yet implemented.
 
+
     final UILayout layout = new UILayout( ILayout.Type.VERTICAL ) ;
+
 
 Note: A _UILayout_ can be a child of another _UILayout_.
 
