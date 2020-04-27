@@ -40,6 +40,14 @@ Note: If you want the child elements to go beyond the area provided by the layou
 
     final UILayout layout = new UILayout( ILayout.Type.VERTICAL ) ;
 
+### Window Layout
+
+For a _UILayout_ to organise its children it needs to have an area, by default it has an area of 0, unless specified by the developer. For the majority of uses cases the developer will want a _UILayout_ that sizes itself to the dimensions of the game window.
+
+    final UILayout windowLayout = UIFactory.constructWindowLayout( ILayout.Type.VERTICAL ) ;
+
+The above call creates a layout that will update its dimensions as the game window is changed.
+
 ## UIList
 
 _UIList_ extends _UILayout_ it allows child elements to go beyond the scope of the list's view port. 
@@ -89,7 +97,7 @@ By default a _UIElement_ does not have all the information it needs to receive u
     final UIButton.Meta buttonMeta = new UIButton.Meta() ;
     {
         final GUIPanelEdge.Meta edge = meta.addComponent( new GUIPanelEdge.Meta() ) ;
-        // ... edge settings go here
+        // ... edge settings ...
     }
 
     final UILayout windowLayout = ui.<UILayout>addElement( UIFactory.createWindowLayout( ILayout.Type.VERTICAL ) ) ;
