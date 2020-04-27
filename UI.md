@@ -79,3 +79,21 @@ As with _UIElement_, you should also extend _Component.Meta_ when extending _Com
 # Entity / UIComponent
 
 By default a _UIElement_ does not have all the information it needs to receive user-input, or display content to the screen, this needs to be provided to it. It is expected that the elements will be added to a _UIComponent_ which is given to an Entity. The _UIComponent_ will acquire the needed resources on behalf of the elements.
+
+    final Entity entity = new Entity( 1 ) ;
+    final UIComponent ui = new UIComponent( entity ) ;
+
+    // Create a button meta object
+    // and add a graphical component.
+    final UIButton.Meta buttonMeta = new UIButton.Meta() ;
+    {
+        final GUIPanelEdge.Meta edge = meta.addComponent( new GUIPanelEdge.Meta() ) ;
+        // ... edge settings go here
+    }
+
+    final UILayout layout = UIGenerator.<UILayout>create( new UILayout.Meta() ) ;
+    final UIButton button = layout.<UIButton>addElement( UIGenerator.<UIButton>create( buttonMeta ) ) ;
+    UIElement.connect( button, button.released(), ( final UIButton _button ) ->
+    {
+        System.out.println( "Button Released!" ) ;
+    } ) ;
