@@ -80,6 +80,7 @@ As with _UIElement_, you should also extend _Component.Meta_ when extending _Com
 
 By default a _UIElement_ does not have all the information it needs to receive user-input, or display content to the screen, this needs to be provided to it. It is expected that the elements will be added to a _UIComponent_ which is given to an Entity. The _UIComponent_ will acquire the needed resources on behalf of the elements.
 
+    // Create our entity that will store our UI.
     final Entity entity = new Entity( 1 ) ;
     final UIComponent ui = new UIComponent( entity ) ;
 
@@ -97,3 +98,6 @@ By default a _UIElement_ does not have all the information it needs to receive u
     {
         System.out.println( "Button Released!" ) ;
     } ) ;
+
+    ui.addElement( layout ) ;
+    addEntity( entity ) ;
