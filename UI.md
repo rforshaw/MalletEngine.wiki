@@ -43,6 +43,8 @@ _UIList_ extends _UILayout_ it allows child elements to go beyond the scope of t
     3) GRID, *to add*
     4) FORM, not yet implemented.
 
+Note: _GUIScrollbar_ can be added to a _UIList_ to visualise the _x_ and _y_ scrollbars.
+
 # Meta
 
 The UI framework provides a variety of ways to construct UIElements, the most important form is _Meta_ objects. A _Meta_ object contains all the base state that is required to construct that _UIElement_. Classes that extend _UIElement_ are expected to also extend _UIElement.Meta_.
