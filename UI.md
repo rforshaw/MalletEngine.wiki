@@ -15,7 +15,7 @@ Similar to Qt _signal and slots_ play a heavy role, if you look at _UIElement_ a
 
 _UIElement_ is typically extended to provide additional logic, for example _UILayout_ or to introduce new signals for a specialist use case (_UIButton_).
 
-Setting the dimensions of a UIElement is not done in pixels, due to a pixel being a different size depending on the monitor the application is running on it is not an appropriate practical unit.
+Setting the dimensions of a UIElement is not done in pixels, due to a pixel being a different size depending on the monitor, it is not a practical unit.
 
 By default the Mallet Engine uses metric (centimetres) when setting dimensions. This can be changed to imperial (inches) within the config.
 
